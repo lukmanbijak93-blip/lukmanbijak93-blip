@@ -98,6 +98,9 @@ Kita bisa mulai dari kebutuhan integrasi, otomatisasi, pelaporan, atau pelatihan
 <a href="https://easyfinancepro.id/">
   <img src="https://img.shields.io/badge/Website-easyfinancepro.id-0E273B?style=for-the-badge&logo=googlechrome&logoColor=7CE4CF&labelColor=06121F" alt="Website: easyfinancepro.id" />
 </a>
+<a href="https://trinaralabs.com/">
+  <img src="https://img.shields.io/badge/Website-trinaralabs.com-0E273B?style=for-the-badge&logo=googlechrome&logoColor=7CE4CF&labelColor=06121F" alt="Website: trinaralabs.com" />
+</a>
 </p>
 
-<p align="center"><sub><a href="https://wa.me/6281285525538">WhatsApp</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/lukmanbi">Instagram @lukmanbi</a> &nbsp;·&nbsp; <a href="https://easyfinancepro.id/">EasyFinancePro</a></sub></p>
+<p align="center"><sub><a href="https://wa.me/6281285525538">WhatsApp</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/lukmanbi">Instagram @lukmanbi</a> &nbsp;·&nbsp; <a href="https://easyfinancepro.id/">EasyFinancePro</a> &nbsp;·&nbsp; <a href="https://trinaralabs.com/">Trinara Labs</a></sub></p>
