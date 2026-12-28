@@ -1,7 +1,7 @@
 // Builds the static README cards (banner, services, workflow, tech stack, contact) in desktop and mobile sizes.
 // Run: node scripts/build-assets.mjs
 import { writeFile } from 'node:fs/promises';
-import { c, mono, text, textWidth, icon, tile, card, ping, delay, svg } from './theme.mjs';
+import { c, mono, text, textWidth, icon, tile, card, delay, svg } from './theme.mjs';
 
 const eyebrow = (x, y, value, size = 11.5) => text(x, y, value, { size, weight: 700, fill: c.teal, font: mono, ls: 1.4 });
 
@@ -250,25 +250,23 @@ ${text(middle, y + height + 26, '0812-8552-5538', { size: 12.5, fill: c.low, anc
 
 function connect() {
   const body = `<g class="in">
-${ping(30, 39.5)}${eyebrow(44, 44, 'MARI BERDISKUSI')}
-${text(24, 84, 'Ingin merapikan sistem, data,', { size: 25, weight: 700, fill: c.text, ls: -0.2 })}
-${text(24, 116, 'atau proses bisnis Anda?', { size: 25, weight: 700, fill: c.text, ls: -0.2 })}
-${text(24, 149, 'Ceritakan alur kerja Anda dan bagian yang ingin diperbaiki.', { size: 15 })}
+${text(24, 52, 'Ingin merapikan sistem, data,', { size: 25, weight: 700, fill: c.text, ls: -0.2 })}
+${text(24, 84, 'atau proses bisnis Anda?', { size: 25, weight: 700, fill: c.text, ls: -0.2 })}
+${text(24, 117, 'Ceritakan alur kerja Anda dan bagian yang ingin diperbaiki.', { size: 15 })}
 </g>
-<g class="in"${delay(0.15)}>${button(704, 58, 268, 54)}</g>`;
-  return svg(1000, 180, { title: 'Mari berdiskusi', desc: connectDesc, css: connectCss, body, glow: [860, 90, 300] });
+<g class="in"${delay(0.15)}>${button(704, 38, 268, 54)}</g>`;
+  return svg(1000, 156, { title: 'Mari berdiskusi', desc: connectDesc, css: connectCss, body, glow: [860, 78, 300] });
 }
 
 function connectMobile() {
   const body = `<g class="in">
-${ping(27, 39.5, 3)}${eyebrow(40, 44, 'MARI BERDISKUSI', 11)}
-${text(20, 84, 'Ingin merapikan sistem,', { size: 23, weight: 700, fill: c.text, ls: -0.2 })}
-${text(20, 113, 'data, atau proses', { size: 23, weight: 700, fill: c.text, ls: -0.2 })}
-${text(20, 142, 'bisnis Anda?', { size: 23, weight: 700, fill: c.text, ls: -0.2 })}
-${text(20, 174, 'Ceritakan alur kerja Anda dan bagian', { size: 15 })}${text(20, 196, 'yang ingin diperbaiki.', { size: 15 })}
+${text(20, 42, 'Ingin merapikan sistem,', { size: 23, weight: 700, fill: c.text, ls: -0.2 })}
+${text(20, 71, 'data, atau proses', { size: 23, weight: 700, fill: c.text, ls: -0.2 })}
+${text(20, 100, 'bisnis Anda?', { size: 23, weight: 700, fill: c.text, ls: -0.2 })}
+${text(20, 132, 'Ceritakan alur kerja Anda dan bagian', { size: 15 })}${text(20, 154, 'yang ingin diperbaiki.', { size: 15 })}
 </g>
-<g class="in"${delay(0.15)}>${button(20, 218, 400, 52)}</g>`;
-  return svg(440, 318, { title: 'Mari berdiskusi', desc: connectDesc, css: connectCss, body, glow: [440, 318, 240] });
+<g class="in"${delay(0.15)}>${button(20, 176, 400, 52)}</g>`;
+  return svg(440, 276, { title: 'Mari berdiskusi', desc: connectDesc, css: connectCss, body, glow: [440, 276, 240] });
 }
 
 const files = {
