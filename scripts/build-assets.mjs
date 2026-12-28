@@ -18,7 +18,6 @@ function chips(x, y, labels, { size = 13, pad = 26, gap = 8, height = 28 } = {})
 /* ---------- Banner ---------- */
 
 const focus = ['Aplikasi', 'Integrasi', 'Otomatisasi', 'Pelaporan'];
-const tagline = 'BUSINESS SYSTEMS · DATA · AUTOMATION';
 
 function banner() {
   const satellites = [
@@ -42,18 +41,14 @@ ${wires.map((d, i) => `<path d="${d}" fill="none" stroke="#2c5d7a" stroke-width=
 ${icon('link', 967, 162, 36, c.text, 1.8)}
 ${text(985, 254, 'INTEGRASI', { size: 10.5, weight: 700, fill: c.teal, anchor: 'middle', font: mono, ls: 1 })}
 ${satellites.map(s => `<rect x="${s.x - 30}" y="${s.y - 30}" width="60" height="60" rx="17" fill="${c.card}" stroke="url(#cs)"/>${icon(s.icon, s.x - 12, s.y - 12, 24)}${text(s.x, s.y + 49, s.label, { size: 10.5, fill: c.low, anchor: 'middle', font: mono, ls: 1 })}`).join('\n')}
-<g class="in">
-<rect x="56" y="44" width="346" height="30" rx="15" fill="${c.card}" stroke="${c.line}"/>
-${ping(73, 59)}${text(88, 63.5, tagline, { size: 11.5, weight: 700, fill: '#b6e9ec', font: mono, ls: 1.4 })}
+<g class="in">${text(54, 119, 'Lukman Bijak Bestari', { size: 56, weight: 700, fill: c.text, ls: -0.6 })}</g>
+<g class="in"${delay(0.12)}>
+${text(56, 162, 'Developer Sistem Bisnis', { size: 21 })}
+<rect x="56" y="187" width="72" height="3" rx="1.5" fill="url(#ac)" class="grow"/>
 </g>
-<g class="in"${delay(0.12)}>${text(54, 150, 'Lukman Bijak Bestari', { size: 56, weight: 700, fill: c.text, ls: -0.6 })}</g>
 <g class="in"${delay(0.24)}>
-${text(56, 193, 'Developer Sistem Bisnis', { size: 21 })}
-<rect x="56" y="218" width="72" height="3" rx="1.5" fill="url(#ac)" class="grow"/>
-</g>
-<g class="in"${delay(0.36)}>
-${text(56, 261, 'Proses lebih jelas. Data lebih terhubung.', { size: 17, fill: '#d6e6f0' })}
-${chips(56, 284, focus)}
+${text(56, 230, 'Proses lebih jelas. Data lebih terhubung.', { size: 17, fill: '#d6e6f0' })}
+${chips(56, 253, focus)}
 </g>`;
   return svg(1200, 360, {
     title: 'Lukman Bijak Bestari',
@@ -64,17 +59,13 @@ ${chips(56, 284, focus)}
 
 function bannerMobile() {
   const body = `<g fill="none" stroke="#7fd0e6"><circle cx="404" cy="34" r="58" stroke-opacity=".14"/><circle cx="404" cy="34" r="96" stroke-opacity=".2" stroke-dasharray="2 10"/></g>
-<g class="in">
-<rect x="24" y="24" width="312" height="28" rx="14" fill="${c.card}" stroke="${c.line}"/>
-${ping(40, 38, 3)}${text(53, 42, tagline, { size: 10.5, weight: 700, fill: '#b6e9ec', font: mono, ls: 1.2 })}
+<g class="in">${text(23, 58, 'Lukman Bijak', { size: 42, weight: 700, fill: c.text, ls: -0.4 })}${text(23, 104, 'Bestari', { size: 42, weight: 700, fill: c.text, ls: -0.4 })}</g>
+<g class="in"${delay(0.12)}>
+<rect x="24" y="124" width="64" height="3" rx="1.5" fill="url(#ac)" class="grow"/>
+${text(24, 160, 'Developer Sistem Bisnis', { size: 17, fill: '#c6dce8' })}${text(24, 184, 'Aplikasi, data, dan otomatisasi', { size: 17, fill: '#c6dce8' })}
 </g>
-<g class="in"${delay(0.12)}>${text(23, 110, 'Lukman Bijak', { size: 42, weight: 700, fill: c.text, ls: -0.4 })}${text(23, 156, 'Bestari', { size: 42, weight: 700, fill: c.text, ls: -0.4 })}</g>
-<g class="in"${delay(0.24)}>
-<rect x="24" y="176" width="64" height="3" rx="1.5" fill="url(#ac)" class="grow"/>
-${text(24, 212, 'Developer Sistem Bisnis', { size: 17, fill: '#c6dce8' })}${text(24, 236, 'Aplikasi, data, dan otomatisasi', { size: 17, fill: '#c6dce8' })}
-</g>
-<g class="in"${delay(0.36)}>${chips(24, 258, focus, { size: 12, pad: 18, gap: 6, height: 26 })}</g>`;
-  return svg(440, 308, { title: 'Lukman Bijak Bestari', desc: 'Developer sistem bisnis: aplikasi, data, dan otomatisasi.', body, glow: [404, 34, 190] });
+<g class="in"${delay(0.24)}>${chips(24, 206, focus, { size: 12, pad: 18, gap: 6, height: 26 })}</g>`;
+  return svg(440, 256, { title: 'Lukman Bijak Bestari', desc: 'Developer sistem bisnis: aplikasi, data, dan otomatisasi.', body, glow: [404, 34, 190] });
 }
 
 /* ---------- What I Build ---------- */

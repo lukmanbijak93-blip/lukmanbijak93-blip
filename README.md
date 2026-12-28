@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/profile-banner-mobile.svg" />
-  <img src="./assets/profile-banner.svg" width="100%" alt="Lukman Bijak Bestari - Developer Sistem Bisnis. Business Systems, Data, Automation." />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Lukman Bijak Bestari - Developer Sistem Bisnis." />
 </picture>
 
 <p>Saya membantu tim menyambungkan sistem, merapikan data, dan menyederhanakan pekerjaan operasional.</p>
